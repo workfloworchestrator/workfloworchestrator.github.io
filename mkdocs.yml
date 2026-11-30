@@ -47,6 +47,8 @@ nav:
       - Overview: projects.md
       - Pydantic Forms: "!include ./pydantic-forms/mkdocs.yml"
       # INCLUDED_REPO: https://github.com/workfloworchestrator/pydantic-forms.git
+      - Pydantic Forms UI: "!include ./pydantic-forms-ui/mkdocs/mkdocs.yml"
+      # INCLUDED_REPO: https://github.com/workfloworchestrator/pydantic-forms-ui.git
   - Community:
       - The Programme:
           - About: about.md
