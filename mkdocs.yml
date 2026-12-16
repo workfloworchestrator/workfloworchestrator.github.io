@@ -67,6 +67,8 @@ nav:
       # INCLUDED_REPO: https://github.com/workfloworchestrator/pydantic-forms.git
       - Orchestrator Agent: "!include ./orchestrator-agent/mkdocs.yml"
       # INCLUDED_REPO: https://github.com/workfloworchestrator/orchestrator-agent.git
+      - Pydantic Forms UI: "!include ./pydantic-forms-ui/mkdocs/mkdocs.yml"
+      # INCLUDED_REPO: https://github.com/workfloworchestrator/pydantic-forms-ui.git
   - Community:
       - The Programme:
           - About: about.md

@@ -4,6 +4,7 @@ orchestrator-ui-library
 lso
 pydantic-forms
 /orchestrator-agent
+pydantic-forms-ui
 
 site/
 .idea
